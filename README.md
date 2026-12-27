@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="./assets/anshita-header.svg" alt="Anshita Verma — Software Engineer, backend and full-stack development" width="100%" />
+  <img src="./anshita-header.svg" alt="Anshita Verma — Software Engineer, backend and full-stack development" width="100%" />
   <p>
     <a href="https://linkedin.com/in/anshita-verma-863280274/">LinkedIn ↗</a>
     &nbsp; · &nbsp;
@@ -33,7 +33,7 @@ I enjoy the engineering behind reliable products: well-defined service boundarie
         <li>Added operation-ID protection against duplicate balance operations, plus recovery and refund handling for unfinished transfers.</li>
         <li>Used Kafka for service events, Redis for rate limiting and temporary workflow state, and Razorpay test mode for payment orders.</li>
       </ul>
-      <p><img src="./assets/fds-architecture.svg" alt="High-level architecture of the Fraud Detection System" width="100%" /></p>
+      <p><img src="./fds-architecture.svg" alt="High-level architecture of the Fraud Detection System" width="100%" /></p>
       <p><sub>Personal development project; end-to-end integration verification is still in progress. Not a production banking platform.</sub></p>
       <p><a href="https://github.com/anshita-21/Fraud-Detection-Sytem">View source and implementation notes ↗</a></p>
     </td>
