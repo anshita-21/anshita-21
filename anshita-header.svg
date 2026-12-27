@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="248" viewBox="0 0 1280 248" role="img" aria-labelledby="title desc">
+  <title id="title">Anshita Verma — Software Engineer</title>
+  <desc id="desc">Minimal warm-white profile header with a geometric systems motif.</desc>
+  <rect width="1280" height="248" rx="18" fill="#F6F7F2"/>
+  <rect x="0" y="0" width="12" height="248" rx="6" fill="#176B57"/>
+  <g opacity="0.35" stroke="#B8C5BD" stroke-width="1">
+    <path d="M760 0V248M840 0V248M920 0V248M1000 0V248M1080 0V248M1160 0V248M1240 0V248"/>
+    <path d="M760 48H1280M760 98H1280M760 148H1280M760 198H1280"/>
+  </g>
+  <text x="72" y="62" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" letter-spacing="3.5" fill="#176B57">SOFTWARE ENGINEER  /  INDIA</text>
+  <text x="68" y="137" font-family="Arial, Helvetica, sans-serif" font-size="58" font-weight="700" letter-spacing="-2.2" fill="#17221E">Anshita Verma</text>
+  <text x="72" y="179" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="500" fill="#4B5B53">Backend systems · Fintech · Full-stack engineering</text>
+  <path d="M72 207H590" stroke="#C5D2CA" stroke-width="2"/>
+  <circle cx="72" cy="207" r="4" fill="#E66B4E"/>
+  <text x="72" y="231" font-family="Arial, Helvetica, sans-serif" font-size="11" letter-spacing="2" fill="#617168">JAVA  /  SPRING BOOT  /  ANGULAR  /  DISTRIBUTED WORKFLOWS</text>
+  <g transform="translate(840 51)">
+    <rect x="0" y="45" width="112" height="58" rx="10" fill="#FFFFFF" stroke="#A9BDB1" stroke-width="2"/>
+    <rect x="176" y="0" width="112" height="58" rx="10" fill="#FFFFFF" stroke="#A9BDB1" stroke-width="2"/>
+    <rect x="176" y="90" width="112" height="58" rx="10" fill="#FFFFFF" stroke="#A9BDB1" stroke-width="2"/>
+    <rect x="352" y="45" width="112" height="58" rx="10" fill="#E6F0EA" stroke="#176B57" stroke-width="2"/>
+    <g fill="#176B57"><circle cx="20" cy="64" r="4"/><circle cx="196" cy="19" r="4"/><circle cx="196" cy="109" r="4"/><circle cx="372" cy="64" r="4"/></g>
+    <g font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="700" fill="#263A31" text-anchor="middle">
+      <text x="56" y="78">API</text><text x="232" y="34">EVENTS</text><text x="232" y="124">DATA</text><text x="408" y="78">SYSTEMS</text>
+    </g>
+    <g stroke="#176B57" stroke-width="2.5" fill="none" stroke-linecap="round">
+      <path d="M112 74H145V29H176"/><path d="M112 74H145V119H176"/><path d="M288 29H320V74H352"/><path d="M288 119H320V74"/>
+    </g>
+    <g fill="#E66B4E"><circle cx="145" cy="74" r="4"/><circle cx="320" cy="74" r="4"/></g>
+  </g>
+</svg>
