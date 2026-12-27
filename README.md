@@ -1,16 +1,81 @@
-<h1 align="center">Hi 👋, I'm Anshita</h1>
-<h3 align="center">A girl who loves dogs and to code. An aspiring full-stack developer exploring the 'full stack' of web technologies.</h3>
-<img align="right" alt="Coding" width="400" src="https://img.freepik.com/free-vector/cute-woman-working-laptop-with-fire-cartoon-vector-icon-illustration-people-technology-isolated_138676-6250.jpg?t=st=1715103158~exp=1715106758~hmac=9122ca4d9ffbadd391448e3b25f6cd16795728274b6edc3d357f6b866720cc4f&w=740">
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=anshita-21&label=Profile%20views&color=0e75b6&style=flat" alt="anshita-21" /> </p>
+<div align="center">
+  <img src="./assets/profile-banner.svg" alt="Anshita Verma — Software Engineer | Backend Systems, Fintech, Full-Stack" width="100%" />
+  <br />
+  <a href="https://linkedin.com/in/anshita-verma-863280274/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://github.com/anshita-21"><img src="https://img.shields.io/badge/GitHub-anshita--21-20232A?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
+</div>About
+I’m a software engineer working across enterprise fintech applications and full-stack systems. My work spans Java and Spring Boot services, Angular and TypeScript applications, API integration, and the debugging and testing needed to keep features maintainable.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/anshita-verma-863280274/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="anshita-verma-863280274/" height="30" width="40" /></a>
-<a href="https://instagram.com/anshita21_" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="anshita21_" height="30" width="40" /></a>
-
-</p>
-
-<h3 align="left">Languages and Tools:</h3>
-<p align="left"> <a href="https://angular.io" target="_blank" rel="noreferrer"> <img src="https://angular.io/assets/images/logos/angular/angular.svg" alt="angular" width="40" height="40"/> </a> <a href="https://www.arduino.cc/" target="_blank" rel="noreferrer"> <img src="https://cdn.worldvectorlogo.com/logos/arduino-1.svg" alt="arduino" width="40" height="40"/> </a> <a href="https://www.gnu.org/software/bash/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/gnu_bash/gnu_bash-icon.svg" alt="bash" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.cprogramming.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/c/c-original.svg" alt="c" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://www.figma.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/figma/figma-icon.svg" alt="figma" width="40" height="40"/> </a> <a href="https://firebase.google.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/firebase/firebase-icon.svg" alt="firebase" width="40" height="40"/> </a> <a href="https://flutter.dev" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/flutterio/flutterio-icon.svg" alt="flutter" width="40" height="40"/> </a> <a href="https://www.framer.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/framer/framer-icon.svg" alt="framer" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://golang.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/go/go-original.svg" alt="go" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://www.java.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="java" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://www.linux.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/linux/linux-original.svg" alt="linux" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="mysql" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://www.python.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="python" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://reactnative.dev/" target="_blank" rel="noreferrer"> <img src="https://reactnative.dev/img/header_logo.svg" alt="reactnative" width="40" height="40"/> </a> <a href="https://spring.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/springio/springio-icon.svg" alt="spring" width="40" height="40"/> </a> <a href="https://tailwindcss.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="tailwind" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://unity.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/unity3d/unity3d-icon.svg" alt="unity" width="40" height="40"/> </a> </p>
-
-<p><img align="center" src="https://github-readme-stats.vercel.app/api/top-langs?username=anshita-21&show_icons=true&locale=en&layout=compact" alt="anshita-21" /></p>
+I’m especially interested in backend engineering, distributed systems, service boundaries, data consistency, and reliable user-facing workflows.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <strong>PROFESSIONAL EXPERIENCE</strong><br /><br />
+      Enterprise fintech application development<br />
+      Angular · TypeScript · shared components/services · dynamic forms · API integration · unit testing · code quality
+    </td>
+    <td width="50%" valign="top">
+      <strong>ENGINEERING INTERESTS</strong><br /><br />
+      Backend systems<br />
+      Microservices · REST APIs · distributed workflows · database design · reliability · system design
+    </td>
+  </tr>
+</table>Selected work
+<table>
+  <tr>
+    <td colspan="2">
+      <h3><a href="https://github.com/anshita-21/Fraud-Detection-Sytem">01 / Fraud Detection System</a></h3>
+      <p><strong>Java 17 · Spring Boot · Microservices · Kafka · Redis · MySQL · React · Docker</strong></p>
+      <p>A multi-service banking workflow project that models account operations, fund transfers, fraud checks, OTP verification, and payment-order creation.</p>
+      <ul>
+        <li>Organized the backend into six Spring Boot services behind an API Gateway.</li>
+        <li>Modelled transfers with explicit states, rule-based checks, and OTP verification for suspicious activity.</li>
+        <li>Added operation-ID based protection against duplicate debit/credit operations, alongside recovery handling for unfinished transfers and refunds.</li>
+        <li>Integrated Kafka for service events, Redis for rate limiting and fraud/transaction workflows, and Razorpay test-mode payment orders.</li>
+      </ul>
+      <p><sub>Personal development project. End-to-end integration verification is still in progress; this is not a production banking system.</sub></p>
+      <a href="https://github.com/anshita-21/Fraud-Detection-Sytem">Explore repository ↗</a>
+      <p align="center"><img src="./assets/fds-architecture.svg" alt="Fraud Detection System high-level architecture" width="100%" /></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/Journal-Junction">02 / Journal Junction</a></h3>
+      <p><strong>MongoDB · Express · React · Node.js · Redux Toolkit</strong></p>
+      <p>A MERN blogging application with authentication, content CRUD workflows, client-side state management, and frontend–backend integration.</p>
+      <a href="https://github.com/anshita-21/Journal-Junction">Explore repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/SkyVue">03 / SkyVue</a></h3>
+      <p><strong>React · JavaScript · PWA · Service Workers</strong></p>
+      <p>A weather progressive web app focused on responsive UI, live weather information, installability, and offline support.</p>
+      <a href="https://sky-vue.vercel.app/">Live demo ↗</a> · <a href="https://github.com/anshita-21/SkyVue">Repository ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/Book-Critic-Chronicles">04 / Book Critic Chronicles</a></h3>
+      <p><strong>React · Tailwind CSS · Firebase</strong></p>
+      <p>A book discovery and review app using Firebase/Firestore for authentication and application data.</p>
+      <a href="https://bookreview-eta.vercel.app/">Live demo ↗</a> · <a href="https://github.com/anshita-21/Book-Critic-Chronicles">Repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/Blockchain-IIITG">05 / Blockchain Security Research</a></h3>
+      <p><strong>Blockchain · Security Analysis · Python</strong></p>
+      <p>Research work exploring blockchain security threats, attack patterns, countermeasures, and analysis techniques.</p>
+      <a href="https://github.com/anshita-21/Blockchain-IIITG">Explore repository ↗</a>
+    </td>
+  </tr>
+</table>Technical toolkit
+Area	Technologies
+Languages	Java · TypeScript · JavaScript · Python · C++
+Backend	Spring Boot · Spring Data JPA · REST APIs · Node.js · Express
+Frontend	Angular · RxJS · React · HTML · SCSS · Tailwind CSS
+Data & messaging	MySQL · PostgreSQL · MongoDB · Redis · Kafka · Firebase
+Tools & quality	Git · Docker · Linux · Postman · Swagger · JUnit · Karma · SonarQube
+<div align="center">
+  <a href="https://linkedin.com/in/anshita-verma-863280274/">LinkedIn</a> &nbsp;·&nbsp;
+  <a href="https://github.com/anshita-21">GitHub</a>
+  <br /><br />
+  <sub>Build thoughtfully. Keep learning. Make systems better.</sub>
+</div>
