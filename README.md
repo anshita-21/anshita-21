@@ -1,81 +1,85 @@
 <div align="center">
-  <img src="./assets/profile-banner.svg" alt="Anshita Verma — Software Engineer | Backend Systems, Fintech, Full-Stack" width="100%" />
-  <br />
-  <a href="https://linkedin.com/in/anshita-verma-863280274/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=flat&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="https://github.com/anshita-21"><img src="https://img.shields.io/badge/GitHub-anshita--21-20232A?style=flat&logo=github&logoColor=white" alt="GitHub" /></a>
-</div>About
-I’m a software engineer working across enterprise fintech applications and full-stack systems. My work spans Java and Spring Boot services, Angular and TypeScript applications, API integration, and the debugging and testing needed to keep features maintainable.
-
-I’m especially interested in backend engineering, distributed systems, service boundaries, data consistency, and reliable user-facing workflows.
-<table>
-  <tr>
-    <td width="50%" valign="top">
-      <strong>PROFESSIONAL EXPERIENCE</strong><br /><br />
-      Enterprise fintech application development<br />
-      Angular · TypeScript · shared components/services · dynamic forms · API integration · unit testing · code quality
-    </td>
-    <td width="50%" valign="top">
-      <strong>ENGINEERING INTERESTS</strong><br /><br />
-      Backend systems<br />
-      Microservices · REST APIs · distributed workflows · database design · reliability · system design
-    </td>
-  </tr>
-</table>Selected work
-<table>
-  <tr>
-    <td colspan="2">
-      <h3><a href="https://github.com/anshita-21/Fraud-Detection-Sytem">01 / Fraud Detection System</a></h3>
-      <p><strong>Java 17 · Spring Boot · Microservices · Kafka · Redis · MySQL · React · Docker</strong></p>
-      <p>A multi-service banking workflow project that models account operations, fund transfers, fraud checks, OTP verification, and payment-order creation.</p>
-      <ul>
-        <li>Organized the backend into six Spring Boot services behind an API Gateway.</li>
-        <li>Modelled transfers with explicit states, rule-based checks, and OTP verification for suspicious activity.</li>
-        <li>Added operation-ID based protection against duplicate debit/credit operations, alongside recovery handling for unfinished transfers and refunds.</li>
-        <li>Integrated Kafka for service events, Redis for rate limiting and fraud/transaction workflows, and Razorpay test-mode payment orders.</li>
-      </ul>
-      <p><sub>Personal development project. End-to-end integration verification is still in progress; this is not a production banking system.</sub></p>
-      <a href="https://github.com/anshita-21/Fraud-Detection-Sytem">Explore repository ↗</a>
-      <p align="center"><img src="./assets/fds-architecture.svg" alt="Fraud Detection System high-level architecture" width="100%" /></p>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anshita-21/Journal-Junction">02 / Journal Junction</a></h3>
-      <p><strong>MongoDB · Express · React · Node.js · Redux Toolkit</strong></p>
-      <p>A MERN blogging application with authentication, content CRUD workflows, client-side state management, and frontend–backend integration.</p>
-      <a href="https://github.com/anshita-21/Journal-Junction">Explore repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anshita-21/SkyVue">03 / SkyVue</a></h3>
-      <p><strong>React · JavaScript · PWA · Service Workers</strong></p>
-      <p>A weather progressive web app focused on responsive UI, live weather information, installability, and offline support.</p>
-      <a href="https://sky-vue.vercel.app/">Live demo ↗</a> · <a href="https://github.com/anshita-21/SkyVue">Repository ↗</a>
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anshita-21/Book-Critic-Chronicles">04 / Book Critic Chronicles</a></h3>
-      <p><strong>React · Tailwind CSS · Firebase</strong></p>
-      <p>A book discovery and review app using Firebase/Firestore for authentication and application data.</p>
-      <a href="https://bookreview-eta.vercel.app/">Live demo ↗</a> · <a href="https://github.com/anshita-21/Book-Critic-Chronicles">Repository ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://github.com/anshita-21/Blockchain-IIITG">05 / Blockchain Security Research</a></h3>
-      <p><strong>Blockchain · Security Analysis · Python</strong></p>
-      <p>Research work exploring blockchain security threats, attack patterns, countermeasures, and analysis techniques.</p>
-      <a href="https://github.com/anshita-21/Blockchain-IIITG">Explore repository ↗</a>
-    </td>
-  </tr>
-</table>Technical toolkit
-Area	Technologies
-Languages	Java · TypeScript · JavaScript · Python · C++
-Backend	Spring Boot · Spring Data JPA · REST APIs · Node.js · Express
-Frontend	Angular · RxJS · React · HTML · SCSS · Tailwind CSS
-Data & messaging	MySQL · PostgreSQL · MongoDB · Redis · Kafka · Firebase
-Tools & quality	Git · Docker · Linux · Postman · Swagger · JUnit · Karma · SonarQube
-<div align="center">
-  <a href="https://linkedin.com/in/anshita-verma-863280274/">LinkedIn</a> &nbsp;·&nbsp;
-  <a href="https://github.com/anshita-21">GitHub</a>
-  <br /><br />
-  <sub>Build thoughtfully. Keep learning. Make systems better.</sub>
+  <img src="./assets/anshita-header.svg" alt="Anshita Verma — Software Engineer, backend and full-stack development" width="100%" />
+  <p>
+    <a href="https://linkedin.com/in/anshita-verma-863280274/">LinkedIn ↗</a>
+    &nbsp; · &nbsp;
+    <a href="https://github.com/anshita-21?tab=repositories">Repositories ↗</a>
+  </p>
 </div>
+
+## A little about me
+
+I'm a software engineer working across **enterprise fintech applications and full-stack systems**. I build and maintain frontend features with **Angular and TypeScript**, and work on backend applications using **Java, Spring Boot and REST APIs**.
+
+I enjoy the engineering behind reliable products: well-defined service boundaries, predictable state transitions, data consistency, useful tests, and interfaces that are straightforward to maintain.
+
+## What I'm working with
+
+| Backend & APIs | Distributed workflows | Frontend & quality |
+|:--|:--|:--|
+| Java · Spring Boot · Spring Data JPA · REST | Kafka · Redis · SQL · idempotency · recovery flows | Angular · TypeScript · RxJS · React · SCSS · Karma · SonarQube |
+
+## Selected work
+
+<table>
+  <tr>
+    <td colspan="2" valign="top">
+      <h3><a href="https://github.com/anshita-21/Fraud-Detection-Sytem">01&nbsp; / &nbsp;Fraud Detection System</a></h3>
+      <p><sub>PERSONAL PROJECT &nbsp;·&nbsp; JAVA 17 &nbsp;·&nbsp; SPRING BOOT &nbsp;·&nbsp; KAFKA &nbsp;·&nbsp; REDIS &nbsp;·&nbsp; MYSQL &nbsp;·&nbsp; REACT</sub></p>
+      <p>A multi-service banking workflow that models account operations, fund transfers, rule-based fraud checks, OTP verification and payment-order creation.</p>
+      <ul>
+        <li>Structured the backend as six Spring Boot services behind an API Gateway.</li>
+        <li>Modelled transfer states, fraud screening and OTP-based verification for suspicious activity.</li>
+        <li>Added operation-ID protection against duplicate balance operations, plus recovery and refund handling for unfinished transfers.</li>
+        <li>Used Kafka for service events, Redis for rate limiting and temporary workflow state, and Razorpay test mode for payment orders.</li>
+      </ul>
+      <p><img src="./assets/fds-architecture.svg" alt="High-level architecture of the Fraud Detection System" width="100%" /></p>
+      <p><sub>Personal development project; end-to-end integration verification is still in progress. Not a production banking platform.</sub></p>
+      <p><a href="https://github.com/anshita-21/Fraud-Detection-Sytem">View source and implementation notes ↗</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/Journal-Junction">02&nbsp; / &nbsp;Journal Junction</a></h3>
+      <p><sub>MERN &nbsp;·&nbsp; REDUX TOOLKIT</sub></p>
+      <p>A full-stack blogging application with authentication, post creation and management, and client-side state handling.</p>
+      <a href="https://github.com/anshita-21/Journal-Junction">View repository ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/SkyVue">03&nbsp; / &nbsp;SkyVue</a></h3>
+      <p><sub>REACT &nbsp;·&nbsp; PWA &nbsp;·&nbsp; SERVICE WORKERS</sub></p>
+      <p>A weather progressive web app with location-based weather information, installability and offline support.</p>
+      <a href="https://sky-vue.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anshita-21/SkyVue">Source ↗</a>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/Book-Critic-Chronicles">04&nbsp; / &nbsp;Book Critic Chronicles</a></h3>
+      <p><sub>REACT &nbsp;·&nbsp; TAILWIND CSS &nbsp;·&nbsp; FIREBASE</sub></p>
+      <p>A book discovery and review application using Firebase/Firestore for authentication and application data.</p>
+      <a href="https://bookreview-eta.vercel.app/">Live demo ↗</a> &nbsp;·&nbsp; <a href="https://github.com/anshita-21/Book-Critic-Chronicles">Source ↗</a>
+    </td>
+    <td width="50%" valign="top">
+      <h3><a href="https://github.com/anshita-21/Blockchain-IIITG">05&nbsp; / &nbsp;Blockchain Security Research</a></h3>
+      <p><sub>IIIT GUWAHATI &nbsp;·&nbsp; SECURITY RESEARCH</sub></p>
+      <p>Research on blockchain security threats, attack patterns and countermeasures, including static-analysis and formal-methods perspectives.</p>
+      <a href="https://github.com/anshita-21/Blockchain-IIITG">View research ↗</a>
+    </td>
+  </tr>
+</table>
+
+## Professional experience
+
+**Enterprise fintech application development**  
+*Angular · TypeScript · RxJS · SCSS · Karma · SonarQube*
+
+- Extend existing shared components and services, configuration-driven UI, and dynamic form workflows.
+- Contribute to Angular 19 migration and SCSS modernisation while maintaining established application patterns.
+- Work on API integration, unit tests, code-quality fixes, and production issue resolution across existing modules.
+
+## Elsewhere
+
+- [LinkedIn](https://linkedin.com/in/anshita-verma-863280274/)
+- [GitHub repositories](https://github.com/anshita-21?tab=repositories)
+
+<p align="center"><sub>Interested in building software that's clear, dependable, and useful.</sub></p>
